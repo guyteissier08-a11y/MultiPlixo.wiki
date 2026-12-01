@@ -48,7 +48,7 @@ Bien qu'aucune donnée personnelle ne soit collectée ni hébergée par l'édite
 **8. Vos droits (RGPD et loi Informatique et Libertés)**
 Conformément au RGPD et à la loi Informatique et Libertés, vous disposez notamment d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité sur les données personnelles vous concernant, ainsi que du droit d'introduire une réclamation auprès de la Commission Nationale de l'Informatique et des Libertés (CNIL) ([https://www.cnil.fr](https://www.google.com/search?q=https%3A%2F%2Fwww.cnil.fr)).
 
-Comme MultiPlixo ne collecte aucune donnée personnelle, l'éditeur ne détient aucune base de données nominative à votre sujet. Vous pouvez néanmoins contacter l'éditeur à l'adresse [votre.adresse@exemple.com] pour toute demande d'information.
+Comme MultiPlixo ne collecte aucune donnée personnelle, l'éditeur ne détient aucune base de données nominative à votre sujet. Vous pouvez néanmoins contacter l'éditeur à l'adresse [guy.teissier08@gmail.com] pour toute demande d'information.
 
 **9. Modification de la politique de confidentialité**
 Cette politique de confidentialité peut être mise à jour à l'avenir, notamment en cas d'évolution des fonctionnalités du jeu ou des exigences légales. Toute modification sera publiée sur cette page avec une nouvelle date de mise à jour.
