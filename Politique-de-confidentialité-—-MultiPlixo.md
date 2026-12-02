@@ -1,6 +1,6 @@
 Politique de confidentialité — MultiPlixo
 
-Dernière mise à jour : 1er décembre 2026
+Dernière mise à jour : 02 décembre 2026
 
 La présente politique de confidentialité décrit la manière dont l'application mobile MultiPlixo (ci-après « l'Application ») traite les informations lors de son utilisation. Elle est rédigée conformément au Règlement général sur la protection des données (RGPD — Règlement (UE) 2016/679) et à la loi n° 78-17 du 6 janvier 1978 modifiée relative à l'informatique, aux fichiers et aux libertés.
 
